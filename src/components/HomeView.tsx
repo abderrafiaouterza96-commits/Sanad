@@ -32,6 +32,7 @@ import {
 } from '../domain/learningPath';
 import { PWAInstallButton } from './PWAControls';
 import type { LabTab } from './EngineeringLabView';
+import manuscriptAccentImg from '../assets/images/sanad_manuscript_accent_1798567413309.jpg';
 
 interface HomeViewProps {
   state: SanadAppState;
@@ -253,7 +254,7 @@ export function HomeView({
         <div className="lg:col-span-5">
           <div className="aspect-[4/3] w-full overflow-hidden rounded-lg border border-[var(--sanad-border)]">
             <img
-              src="/src/assets/images/sanad_manuscript_accent_1798567413309.jpg"
+              src={manuscriptAccentImg}
               alt="زخرفة مخطوطة هادئة"
               className="w-full h-full object-cover"
             />

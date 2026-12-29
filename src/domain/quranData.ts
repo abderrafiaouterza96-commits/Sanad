@@ -73,9 +73,10 @@ let cachedTafsirPromise: Promise<Record<string, string>> | null = null;
 export function loadQuranBundle(): Promise<QuranBundle> {
   if (!cachedQuranPromise) {
     cachedQuranPromise = (async () => {
+      const base = import.meta.env.BASE_URL || './';
       const [qRes, mRes] = await Promise.all([
-        fetch('/data/quran-hafs.json'),
-        fetch('/data/content-meta.json').catch(() => null),
+        fetch(`${base}data/quran-hafs.json`),
+        fetch(`${base}data/content-meta.json`).catch(() => null),
       ]);
       if (!qRes.ok) {
         cachedQuranPromise = null;
@@ -117,7 +118,8 @@ export function loadQuranBundle(): Promise<QuranBundle> {
 export function loadTafsirMap(): Promise<Record<string, string>> {
   if (!cachedTafsirPromise) {
     cachedTafsirPromise = (async () => {
-      const res = await fetch('/data/tafsir-muyassar.json');
+      const base = import.meta.env.BASE_URL || './';
+      const res = await fetch(`${base}data/tafsir-muyassar.json`);
       if (!res.ok) {
         cachedTafsirPromise = null;
         throw new Error('تعذر تحميل ملف التفسير المحلي (/data/tafsir-muyassar.json).');
