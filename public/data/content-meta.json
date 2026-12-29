@@ -1,0 +1,10 @@
+{
+  "source": "api.alquran.cloud (Tanzil-derived Uthmani Hafs & Al-Muyassar)",
+  "riwaya": "hafs",
+  "surahCount": 114,
+  "ayahCount": 6236,
+  "quranSha256": "99770ce16dd192625ac7acb5ab6273d0748ffd1d5d77f92c6f062fceeb307c7c",
+  "tafsirEntries": 6236,
+  "tafsirSha256": "9d8fe9302e28d8eda0b7f9d7a6b0fa0ffae03fa67439860ffaeb3e0752d15875",
+  "generatedAt": "2026-12-29T18:28:40.708Z"
+}

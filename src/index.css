@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --sanad-bg: #F6F4EF;
+  --sanad-surface: #FFFFFF;
+  --sanad-surface-muted: #EDE9E0;
+  --sanad-border: #E0DAD0;
+  --sanad-ink: #17221E;
+  --sanad-ink-muted: #506059;
+  --sanad-accent: #12503D;
+  --sanad-accent-hover: #0C3D2E;
+  --sanad-accent-soft: #E5EFEA;
+  --sanad-brass: #9A7228;
+  --sanad-brass-soft: #F7F1E3;
+  --sanad-danger: #B42318;
+  --sanad-danger-soft: #FEECEB;
+}
+
+.dark {
+  --sanad-bg: #0D1412;
+  --sanad-surface: #141E1B;
+  --sanad-surface-muted: #1A2723;
+  --sanad-border: #24352F;
+  --sanad-ink: #EDF2EF;
+  --sanad-ink-muted: #A1B3AA;
+  --sanad-accent: #3EA884;
+  --sanad-accent-hover: #52BA96;
+  --sanad-accent-soft: #162E26;
+  --sanad-brass: #D4A955;
+  --sanad-brass-soft: #2A2315;
+  --sanad-danger: #F07167;
+  --sanad-danger-soft: #2E1918;
+}
+
+@layer base {
+  html {
+    direction: rtl;
+    font-family: 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
+    background-color: var(--sanad-bg);
+    color: var(--sanad-ink);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--sanad-bg);
+    color: var(--sanad-ink);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  .dark body {
+    letter-spacing: 0.005em;
+  }
+}
+
+.font-display {
+  font-family: 'Amiri', Georgia, serif;
+}
+
+.font-mono-data {
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
